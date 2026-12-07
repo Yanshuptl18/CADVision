@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-12-07T16:04:38.119305+00:00",
+  "confidence_note": "Heuristic normalized evidence score in [0, 1]; not calibrated statistical probability.",
+  "images_processed": 5,
+  "aggregate_counts": {
+    "total_component_records": 160,
+    "cad_visible": 64,
+    "cad_occluded": 96,
+    "PRESENT": 57,
+    "ABSENT": 6,
+    "UNCERTAIN": 97,
+    "visible_UNCERTAIN": 1
+  },
+  "images": [
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00.png",
+      "cad_image": "FG_00.png",
+      "total_components": 32,
+      "cad_visible": 14,
+      "cad_occluded": 18,
+      "PRESENT": 14,
+      "ABSENT": 0,
+      "UNCERTAIN": 18,
+      "visible_UNCERTAIN": 0,
+      "registration_status": "SUCCESS",
+      "registration_confidence": 0.704,
+      "registration_method": "gradient_ecc_homography",
+      "report_json": "../cases/Case1/BG_00/components_report.json"
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage.png",
+      "cad_image": "FG_00.png",
+      "total_components": 32,
+      "cad_visible": 14,
+      "cad_occluded": 18,
+      "PRESENT": 12,
+      "ABSENT": 2,
+      "UNCERTAIN": 18,
+      "visible_UNCERTAIN": 0,
+      "registration_status": "SUCCESS",
+      "registration_confidence": 0.688,
+      "registration_method": "gradient_ecc_homography",
+      "report_json": "../cases/Case1/BG_00_TestImage/components_report.json"
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "cad_image": "FG_00.png",
+      "total_components": 32,
+      "cad_visible": 14,
+      "cad_occluded": 18,
+      "PRESENT": 12,
+      "ABSENT": 2,
+      "UNCERTAIN": 18,
+      "visible_UNCERTAIN": 0,
+      "registration_status": "SUCCESS",
+      "registration_confidence": 0.7006,
+      "registration_method": "gradient_ecc_homography",
+      "report_json": "../cases/Case1/BG_00_TestImage2/components_report.json"
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage3.png",
+      "cad_image": "FG_00.png",
+      "total_components": 32,
+      "cad_visible": 14,
+      "cad_occluded": 18,
+      "PRESENT": 13,
+      "ABSENT": 0,
+      "UNCERTAIN": 19,
+      "visible_UNCERTAIN": 1,
+      "registration_status": "SUCCESS",
+      "registration_confidence": 0.7057,
+      "registration_method": "gradient_ecc_homography",
+      "report_json": "../cases/Case1/BG_00_TestImage3/components_report.json"
+    },
+    {
+      "case_id": "TestCase2",
+      "input_image": "BG_00.png",
+      "cad_image": "FG_00.png",
+      "total_components": 32,
+      "cad_visible": 8,
+      "cad_occluded": 24,
+      "PRESENT": 6,
+      "ABSENT": 2,
+      "UNCERTAIN": 24,
+      "visible_UNCERTAIN": 0,
+      "registration_status": "SUCCESS",
+      "registration_confidence": 0.6086,
+      "registration_method": "gradient_ecc_affine",
+      "report_json": "../cases/TestCase2/BG_00/components_report.json"
+    }
+  ],
+  "dynamic_findings": [
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00.png",
+      "highlights": [
+        "All 14 CAD-visible parts classified PRESENT."
+      ]
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage.png",
+      "highlights": [
+        "SV=10 (large_washer_1): ABSENT (conf=0.969, ABSENT_SMOOTH_UNIFORM_SURFACE)",
+        "SV=24 (hex nut style 1 gradeab_iso-7_BRep_1.021): ABSENT (conf=0.979, ABSENT_SMOOTH_UNIFORM_SURFACE)"
+      ]
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "highlights": [
+        "SV=10 (large_washer_1): ABSENT (conf=0.765, ABSENT_AT_NOMINAL_POTENTIAL_RELOCATION)",
+        "SV=24 (hex nut style 1 gradeab_iso-7_BRep_1.021): ABSENT (conf=0.753, ABSENT_AT_NOMINAL_POTENTIAL_RELOCATION)"
+      ]
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage3.png",
+      "highlights": [
+        "SV=25 (hex nut style 1 gradeab_iso-7_BRep_1.017): UNCERTAIN (conf=0.500, UNCERTAIN_POSSIBLE_OCCLUSION)"
+      ]
+    },
+    {
+      "case_id": "TestCase2",
+      "input_image": "BG_00.png",
+      "highlights": [
+        "SV=30 (Bolts_M8_2): ABSENT (conf=0.600, ABSENT_EMPTY_HOLE_OR_LOW_DETAIL)",
+        "SV=31 (Bolts_M8_1): ABSENT (conf=0.600, ABSENT_EMPTY_HOLE_OR_LOW_DETAIL)"
+      ]
+    }
+  ],
+  "limitations": [
+    "Missing CAD stencil labels indicate CAD-view occlusion/framing (UNCERTAIN), never proof of physical absence.",
+    "No independent human ground-truth labels exist in the raw dataset; precision/recall cannot be claimed yet.",
+    "Single uncalibrated 2D photos do not provide camera intrinsics or physical millimeter scale tolerances.",
+    "Global 2D transformation aligns dominant planar surfaces while residual 3D depth parallax is handled via \u00b116 px local ROI matching."
+  ]
+}

@@ -1,0 +1,6 @@
+case_id,input_image,cad_image,total_components,cad_visible,cad_occluded,PRESENT,ABSENT,UNCERTAIN,visible_UNCERTAIN,registration_status,registration_confidence,registration_method,report_json
+Case1,BG_00.png,FG_00.png,32,14,18,14,0,18,0,SUCCESS,0.704,gradient_ecc_homography,../cases/Case1/BG_00/components_report.json
+Case1,BG_00_TestImage.png,FG_00.png,32,14,18,12,2,18,0,SUCCESS,0.688,gradient_ecc_homography,../cases/Case1/BG_00_TestImage/components_report.json
+Case1,BG_00_TestImage2.png,FG_00.png,32,14,18,12,2,18,0,SUCCESS,0.7006,gradient_ecc_homography,../cases/Case1/BG_00_TestImage2/components_report.json
+Case1,BG_00_TestImage3.png,FG_00.png,32,14,18,13,0,19,1,SUCCESS,0.7057,gradient_ecc_homography,../cases/Case1/BG_00_TestImage3/components_report.json
+TestCase2,BG_00.png,FG_00.png,32,8,24,6,2,24,0,SUCCESS,0.6086,gradient_ecc_affine,../cases/TestCase2/BG_00/components_report.json

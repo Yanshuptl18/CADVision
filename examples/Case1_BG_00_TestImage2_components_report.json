@@ -1,0 +1,1449 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-12-07T16:03:35.676939+00:00",
+  "case_id": "Case1",
+  "input_image": "BG_00_TestImage2.png",
+  "cad_image": "FG_00.png",
+  "counts": {
+    "total": 32,
+    "cad_visible": 14,
+    "cad_occluded": 18,
+    "PRESENT": 12,
+    "ABSENT": 2,
+    "UNCERTAIN": 18,
+    "visible_UNCERTAIN": 0,
+    "relocations_flagged": 2
+  },
+  "registration": {
+    "status": "SUCCESS",
+    "confidence_score": 0.7006,
+    "selected_method": "gradient_ecc_homography",
+    "transform_type": "homography",
+    "cad_size_wh": [
+      4032,
+      3024
+    ],
+    "real_size_wh": [
+      4032,
+      3024
+    ],
+    "baseline_grad_corr": 0.4623,
+    "post_grad_corr": 0.6077,
+    "ecc_score": 0.6696,
+    "edge_alignment_score": 0.9641,
+    "init_source": "identity",
+    "failure_reason": null,
+    "runtime_sec": 3.766,
+    "feature_matches": [
+      {
+        "detector": "ORB",
+        "keypoints_cad": 760,
+        "keypoints_real": 2000,
+        "good_matches": 3,
+        "inliers": 0,
+        "inlier_ratio": 0.0,
+        "reprojection_error_px": null,
+        "runtime_sec": 0.028
+      },
+      {
+        "detector": "SIFT",
+        "keypoints_cad": 198,
+        "keypoints_real": 2001,
+        "good_matches": 1,
+        "inliers": 0,
+        "inlier_ratio": 0.0,
+        "reprojection_error_px": null,
+        "runtime_sec": 0.1495
+      }
+    ],
+    "notes": [
+      "Init seed: identity (ORB inliers=0/3, SIFT inliers=0/1).",
+      "Resolution mapping: CAD 4032x3024 -> Real 4032x3024 via working 800x600."
+    ]
+  },
+  "visualizations": {
+    "original_real": "original_real.png",
+    "original_cad": "original_cad.png",
+    "registered_cad_overlay": "registered_cad_overlay.png",
+    "annotated_real": "annotated_real.png",
+    "annotated_cad": "annotated_cad.png",
+    "present_parts": "present_parts.png",
+    "absent_parts": "absent_parts.png",
+    "uncertain_parts": "uncertain_parts.png",
+    "registration_diagnostics": "registration_diagnostics.png"
+  },
+  "warnings": [
+    "Image BG_00_TestImage2.png contains 304 non-opaque alpha pixels (min=0, max=255)."
+  ],
+  "components": [
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "side_cover",
+      "node_id": 0,
+      "stencil_value": 1,
+      "cad_visibility": "FRAGMENTED_OR_EDGE_ONLY",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=FRAGMENTED_OR_EDGE_ONLY; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": [
+        1254,
+        192,
+        1821,
+        1929
+      ],
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "box",
+      "node_id": 0,
+      "stencil_value": 2,
+      "cad_visibility": "PRESENT_IN_CAD_MASK",
+      "classification": "PRESENT",
+      "confidence_score": 0.932,
+      "reason_code": "STRUCTURAL_BOUNDARY_AND_GRADIENT_MATCH",
+      "reason_detail": "Structural body verified via boundary recall (0.485) and gradient match (0.291).",
+      "cad_bbox_xywh_px": [
+        1255,
+        193,
+        1819,
+        1927
+      ],
+      "expected_bbox_xywh_px": [
+        1221,
+        191,
+        1883,
+        1948
+      ],
+      "observed_bbox_xywh_px": [
+        1225,
+        191,
+        1883,
+        1948
+      ],
+      "expected_centroid_xy_px": [
+        2128.49,
+        1147.87
+      ],
+      "observed_centroid_xy_px": [
+        2132.49,
+        1147.87
+      ],
+      "evidence_scores": {
+        "boundary_edge_score": 1.0,
+        "interior_edge_score": 0.1211,
+        "gradient_corr_score": 0.9729,
+        "appearance_contrast_score": 1.0,
+        "structural_match_score": 0.9878,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 25.18,
+        "raw_dynamic_range": 96.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "slanted_plate",
+      "node_id": 0,
+      "stencil_value": 3,
+      "cad_visibility": "FRAGMENTED_OR_EDGE_ONLY",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=FRAGMENTED_OR_EDGE_ONLY; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": [
+        1404,
+        918,
+        1379,
+        1139
+      ],
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "small_washer_2",
+      "node_id": 0,
+      "stencil_value": 4,
+      "cad_visibility": "FRAGMENTED_OR_EDGE_ONLY",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=FRAGMENTED_OR_EDGE_ONLY; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": [
+        1405,
+        878,
+        1531,
+        1180
+      ],
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "small_washer_1",
+      "node_id": 0,
+      "stencil_value": 5,
+      "cad_visibility": "FRAGMENTED_OR_EDGE_ONLY",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=FRAGMENTED_OR_EDGE_ONLY; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": [
+        1517,
+        633,
+        1266,
+        1424
+      ],
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "large_washer_5",
+      "node_id": 0,
+      "stencil_value": 6,
+      "cad_visibility": "PRESENT_IN_CAD_MASK",
+      "classification": "PRESENT",
+      "confidence_score": 0.7836,
+      "reason_code": "FASTENER_STRUCTURE_AND_CONTRAST_VERIFIED",
+      "reason_detail": "Verified structure (bnd=0.234, coreEd=0.057) and metallic contrast (std=17.2, dyn=53.0).",
+      "cad_bbox_xywh_px": [
+        1518,
+        1897,
+        233,
+        158
+      ],
+      "expected_bbox_xywh_px": [
+        1483,
+        1907,
+        246,
+        162
+      ],
+      "observed_bbox_xywh_px": [
+        1487,
+        1911,
+        246,
+        162
+      ],
+      "expected_centroid_xy_px": [
+        1605.7,
+        1970.52
+      ],
+      "observed_centroid_xy_px": [
+        1609.7,
+        1974.52
+      ],
+      "evidence_scores": {
+        "boundary_edge_score": 0.6683,
+        "interior_edge_score": 1.0,
+        "gradient_corr_score": 0.1302,
+        "appearance_contrast_score": 1.0,
+        "structural_match_score": 0.4262,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 17.2,
+        "raw_dynamic_range": 53.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "large_washer_4",
+      "node_id": 0,
+      "stencil_value": 7,
+      "cad_visibility": "PRESENT_IN_CAD_MASK",
+      "classification": "PRESENT",
+      "confidence_score": 0.662,
+      "reason_code": "FASTENER_STRUCTURE_AND_CONTRAST_VERIFIED",
+      "reason_detail": "Verified structure (bnd=0.067, coreEd=0.055) and metallic contrast (std=22.4, dyn=56.0).",
+      "cad_bbox_xywh_px": [
+        1405,
+        919,
+        284,
+        257
+      ],
+      "expected_bbox_xywh_px": [
+        1375,
+        918,
+        295,
+        258
+      ],
+      "observed_bbox_xywh_px": [
+        1391,
+        906,
+        295,
+        258
+      ],
+      "expected_centroid_xy_px": [
+        1525.58,
+        1019.02
+      ],
+      "observed_centroid_xy_px": [
+        1541.58,
+        1007.02
+      ],
+      "evidence_scores": {
+        "boundary_edge_score": 0.1925,
+        "interior_edge_score": 1.0,
+        "gradient_corr_score": 0.3418,
+        "appearance_contrast_score": 1.0,
+        "structural_match_score": 0.2597,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 22.44,
+        "raw_dynamic_range": 56.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "large_washer_3",
+      "node_id": 0,
+      "stencil_value": 8,
+      "cad_visibility": "PRESENT_IN_CAD_MASK",
+      "classification": "PRESENT",
+      "confidence_score": 0.8332,
+      "reason_code": "FASTENER_STRUCTURE_AND_CONTRAST_VERIFIED",
+      "reason_detail": "Verified structure (bnd=0.248, coreEd=0.056) and metallic contrast (std=27.0, dyn=84.0).",
+      "cad_bbox_xywh_px": [
+        2553,
+        1851,
+        229,
+        171
+      ],
+      "expected_bbox_xywh_px": [
+        2572,
+        1848,
+        240,
+        176
+      ],
+      "observed_bbox_xywh_px": [
+        2588,
+        1860,
+        240,
+        176
+      ],
+      "expected_centroid_xy_px": [
+        2681.47,
+        1907.81
+      ],
+      "observed_centroid_xy_px": [
+        2697.47,
+        1919.81
+      ],
+      "evidence_scores": {
+        "boundary_edge_score": 0.7087,
+        "interior_edge_score": 1.0,
+        "gradient_corr_score": 0.5051,
+        "appearance_contrast_score": 1.0,
+        "structural_match_score": 0.6171,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 27.03,
+        "raw_dynamic_range": 84.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "large_washer_2",
+      "node_id": 0,
+      "stencil_value": 9,
+      "cad_visibility": "PRESENT_IN_CAD_MASK",
+      "classification": "PRESENT",
+      "confidence_score": 0.7011,
+      "reason_code": "FASTENER_STRUCTURE_AND_CONTRAST_VERIFIED",
+      "reason_detail": "Verified structure (bnd=0.153, coreEd=0.067) and metallic contrast (std=26.8, dyn=80.0).",
+      "cad_bbox_xywh_px": [
+        2040,
+        1433,
+        251,
+        207
+      ],
+      "expected_bbox_xywh_px": [
+        2033,
+        1428,
+        263,
+        211
+      ],
+      "observed_bbox_xywh_px": [
+        2037,
+        1424,
+        263,
+        211
+      ],
+      "expected_centroid_xy_px": [
+        2158.27,
+        1503.04
+      ],
+      "observed_centroid_xy_px": [
+        2162.27,
+        1499.04
+      ],
+      "evidence_scores": {
+        "boundary_edge_score": 0.4368,
+        "interior_edge_score": 1.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 1.0,
+        "structural_match_score": 0.2402,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 26.77,
+        "raw_dynamic_range": 80.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "large_washer_1",
+      "node_id": 0,
+      "stencil_value": 10,
+      "cad_visibility": "PRESENT_IN_CAD_MASK",
+      "classification": "ABSENT",
+      "confidence_score": 0.7655,
+      "reason_code": "ABSENT_AT_NOMINAL_POTENTIAL_RELOCATION",
+      "reason_detail": "Degraded nominal match (nom_cc=0.042); matching feature detected 48.4 px away (dx=-42, dy=+24).",
+      "cad_bbox_xywh_px": [
+        2658,
+        879,
+        277,
+        255
+      ],
+      "expected_bbox_xywh_px": [
+        2676,
+        865,
+        287,
+        256
+      ],
+      "observed_bbox_xywh_px": [
+        2634,
+        889,
+        287,
+        256
+      ],
+      "expected_centroid_xy_px": [
+        2803.67,
+        965.28
+      ],
+      "observed_centroid_xy_px": [
+        2777.5,
+        1017.0
+      ],
+      "evidence_scores": {
+        "boundary_edge_score": 0.9255,
+        "interior_edge_score": 0.9917,
+        "gradient_corr_score": 0.3228,
+        "appearance_contrast_score": 1.0,
+        "structural_match_score": 0.6543,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.7655,
+        "registration_confidence": 0.7006,
+        "raw_std": 24.61,
+        "raw_dynamic_range": 76.0
+      },
+      "potential_relocation": {
+        "component_name": "large_washer_1",
+        "expected_centroid_xy": [
+          2803.67,
+          965.28
+        ],
+        "observed_centroid_xy": [
+          2777.5,
+          1017.0
+        ],
+        "displacement_dx_px": -42.0,
+        "displacement_dy_px": 24.0,
+        "displacement_px": 48.4,
+        "detection_confidence": 0.7655,
+        "observed_bbox_xywh": [
+          2634,
+          889,
+          287,
+          256
+        ]
+      }
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "M10_nuts_5",
+      "node_id": 0,
+      "stencil_value": 11,
+      "cad_visibility": "FRAGMENTED_OR_EDGE_ONLY",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=FRAGMENTED_OR_EDGE_ONLY; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": [
+        1450,
+        961,
+        1387,
+        1096
+      ],
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "M10_nuts_4",
+      "node_id": 0,
+      "stencil_value": 12,
+      "cad_visibility": "FRAGMENTED_OR_EDGE_ONLY",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=FRAGMENTED_OR_EDGE_ONLY; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": [
+        2079,
+        633,
+        674,
+        1409
+      ],
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "M10_nuts_3",
+      "node_id": 0,
+      "stencil_value": 13,
+      "cad_visibility": "FRAGMENTED_OR_EDGE_ONLY",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=FRAGMENTED_OR_EDGE_ONLY; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": [
+        1243,
+        890,
+        1674,
+        1098
+      ],
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "M10_nuts_2",
+      "node_id": 0,
+      "stencil_value": 14,
+      "cad_visibility": "FRAGMENTED_OR_EDGE_ONLY",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=FRAGMENTED_OR_EDGE_ONLY; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": [
+        1261,
+        888,
+        445,
+        1204
+      ],
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "M10_nuts_1",
+      "node_id": 0,
+      "stencil_value": 15,
+      "cad_visibility": "FRAGMENTED_OR_EDGE_ONLY",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=FRAGMENTED_OR_EDGE_ONLY; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": [
+        2589,
+        1883,
+        173,
+        143
+      ],
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "M8_nuts_3",
+      "node_id": 0,
+      "stencil_value": 16,
+      "cad_visibility": "PRESENT_IN_CAD_MASK",
+      "classification": "PRESENT",
+      "confidence_score": 0.7231,
+      "reason_code": "FASTENER_STRUCTURE_AND_CONTRAST_VERIFIED",
+      "reason_detail": "Verified structure (bnd=0.196, coreEd=0.045) and metallic contrast (std=33.9, dyn=86.0).",
+      "cad_bbox_xywh_px": [
+        2577,
+        634,
+        71,
+        111
+      ],
+      "expected_bbox_xywh_px": [
+        2590,
+        624,
+        73,
+        110
+      ],
+      "observed_bbox_xywh_px": [
+        2594,
+        608,
+        73,
+        110
+      ],
+      "expected_centroid_xy_px": [
+        2628.82,
+        678.19
+      ],
+      "observed_centroid_xy_px": [
+        2632.82,
+        662.19
+      ],
+      "evidence_scores": {
+        "boundary_edge_score": 0.5603,
+        "interior_edge_score": 0.8945,
+        "gradient_corr_score": 0.1135,
+        "appearance_contrast_score": 1.0,
+        "structural_match_score": 0.3592,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 33.95,
+        "raw_dynamic_range": 86.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "M8_nuts_6",
+      "node_id": 0,
+      "stencil_value": 17,
+      "cad_visibility": "FRAGMENTED_OR_EDGE_ONLY",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=FRAGMENTED_OR_EDGE_ONLY; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": [
+        2494,
+        659,
+        423,
+        1383
+      ],
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "M8_nuts_5",
+      "node_id": 0,
+      "stencil_value": 18,
+      "cad_visibility": "FRAGMENTED_OR_EDGE_ONLY",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=FRAGMENTED_OR_EDGE_ONLY; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": [
+        2143,
+        1104,
+        725,
+        914
+      ],
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "M8_nuts_4",
+      "node_id": 0,
+      "stencil_value": 19,
+      "cad_visibility": "FRAGMENTED_OR_EDGE_ONLY",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=FRAGMENTED_OR_EDGE_ONLY; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": [
+        2080,
+        1470,
+        180,
+        158
+      ],
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "M8_nuts_1",
+      "node_id": 0,
+      "stencil_value": 20,
+      "cad_visibility": "FRAGMENTED_OR_EDGE_ONLY",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=FRAGMENTED_OR_EDGE_ONLY; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": [
+        1244,
+        659,
+        1672,
+        1432
+      ],
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "M8_nuts_2",
+      "node_id": 0,
+      "stencil_value": 21,
+      "cad_visibility": "FRAGMENTED_OR_EDGE_ONLY",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=FRAGMENTED_OR_EDGE_ONLY; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": [
+        1261,
+        889,
+        451,
+        1164
+      ],
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.019",
+      "node_id": 0,
+      "stencil_value": 22,
+      "cad_visibility": "PRESENT_IN_CAD_MASK",
+      "classification": "PRESENT",
+      "confidence_score": 0.8855,
+      "reason_code": "FASTENER_STRUCTURE_AND_CONTRAST_VERIFIED",
+      "reason_detail": "Verified structure (bnd=0.414, coreEd=0.072) and metallic contrast (std=33.4, dyn=108.0).",
+      "cad_bbox_xywh_px": [
+        2590,
+        1884,
+        172,
+        158
+      ],
+      "expected_bbox_xywh_px": [
+        2611,
+        1882,
+        181,
+        162
+      ],
+      "observed_bbox_xywh_px": [
+        2599,
+        1894,
+        181,
+        162
+      ],
+      "expected_centroid_xy_px": [
+        2700.01,
+        1963.28
+      ],
+      "observed_centroid_xy_px": [
+        2688.01,
+        1975.28
+      ],
+      "evidence_scores": {
+        "boundary_edge_score": 1.0,
+        "interior_edge_score": 1.0,
+        "gradient_corr_score": 0.154,
+        "appearance_contrast_score": 1.0,
+        "structural_match_score": 0.6193,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 33.44,
+        "raw_dynamic_range": 108.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.020",
+      "node_id": 0,
+      "stencil_value": 23,
+      "cad_visibility": "PRESENT_IN_CAD_MASK",
+      "classification": "PRESENT",
+      "confidence_score": 0.8786,
+      "reason_code": "FASTENER_STRUCTURE_AND_CONTRAST_VERIFIED",
+      "reason_detail": "Verified structure (bnd=0.355, coreEd=0.056) and metallic contrast (std=30.3, dyn=90.0).",
+      "cad_bbox_xywh_px": [
+        2080,
+        1471,
+        179,
+        182
+      ],
+      "expected_bbox_xywh_px": [
+        2075,
+        1467,
+        188,
+        185
+      ],
+      "observed_bbox_xywh_px": [
+        2091,
+        1451,
+        188,
+        185
+      ],
+      "expected_centroid_xy_px": [
+        2167.99,
+        1560.13
+      ],
+      "observed_centroid_xy_px": [
+        2183.99,
+        1544.13
+      ],
+      "evidence_scores": {
+        "boundary_edge_score": 1.0,
+        "interior_edge_score": 1.0,
+        "gradient_corr_score": 0.0853,
+        "appearance_contrast_score": 1.0,
+        "structural_match_score": 0.5884,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 30.34,
+        "raw_dynamic_range": 90.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+      "node_id": 0,
+      "stencil_value": 24,
+      "cad_visibility": "PRESENT_IN_CAD_MASK",
+      "classification": "ABSENT",
+      "confidence_score": 0.7526,
+      "reason_code": "ABSENT_AT_NOMINAL_POTENTIAL_RELOCATION",
+      "reason_detail": "Degraded nominal match (nom_cc=0.008); matching feature detected 63.2 px away (dx=-36, dy=+52).",
+      "cad_bbox_xywh_px": [
+        2699,
+        931,
+        217,
+        193
+      ],
+      "expected_bbox_xywh_px": [
+        2718,
+        917,
+        226,
+        194
+      ],
+      "observed_bbox_xywh_px": [
+        2682,
+        969,
+        226,
+        194
+      ],
+      "expected_centroid_xy_px": [
+        2830.38,
+        1013.59
+      ],
+      "observed_centroid_xy_px": [
+        2795.0,
+        1066.0
+      ],
+      "evidence_scores": {
+        "boundary_edge_score": 1.0,
+        "interior_edge_score": 0.946,
+        "gradient_corr_score": 0.0905,
+        "appearance_contrast_score": 1.0,
+        "structural_match_score": 0.5907,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.7526,
+        "registration_confidence": 0.7006,
+        "raw_std": 32.68,
+        "raw_dynamic_range": 105.0
+      },
+      "potential_relocation": {
+        "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+        "expected_centroid_xy": [
+          2830.38,
+          1013.59
+        ],
+        "observed_centroid_xy": [
+          2795.0,
+          1066.0
+        ],
+        "displacement_dx_px": -36.0,
+        "displacement_dy_px": 52.0,
+        "displacement_px": 63.2,
+        "detection_confidence": 0.7526,
+        "observed_bbox_xywh": [
+          2682,
+          969,
+          226,
+          194
+        ]
+      }
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+      "node_id": 0,
+      "stencil_value": 25,
+      "cad_visibility": "PRESENT_IN_CAD_MASK",
+      "classification": "PRESENT",
+      "confidence_score": 0.7906,
+      "reason_code": "FASTENER_STRUCTURE_AND_CONTRAST_VERIFIED",
+      "reason_detail": "Verified structure (bnd=0.257, coreEd=0.047) and metallic contrast (std=28.2, dyn=71.0).",
+      "cad_bbox_xywh_px": [
+        1450,
+        962,
+        191,
+        213
+      ],
+      "expected_bbox_xywh_px": [
+        1421,
+        961,
+        199,
+        214
+      ],
+      "observed_bbox_xywh_px": [
+        1417,
+        977,
+        199,
+        214
+      ],
+      "expected_centroid_xy_px": [
+        1519.64,
+        1068.91
+      ],
+      "observed_centroid_xy_px": [
+        1515.64,
+        1084.91
+      ],
+      "evidence_scores": {
+        "boundary_edge_score": 0.7351,
+        "interior_edge_score": 0.9385,
+        "gradient_corr_score": 0.1538,
+        "appearance_contrast_score": 1.0,
+        "structural_match_score": 0.4735,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 28.18,
+        "raw_dynamic_range": 71.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.018",
+      "node_id": 0,
+      "stencil_value": 26,
+      "cad_visibility": "PRESENT_IN_CAD_MASK",
+      "classification": "PRESENT",
+      "confidence_score": 0.865,
+      "reason_code": "FASTENER_STRUCTURE_AND_CONTRAST_VERIFIED",
+      "reason_detail": "Verified structure (bnd=0.530, coreEd=0.047) and metallic contrast (std=23.1, dyn=63.0).",
+      "cad_bbox_xywh_px": [
+        1555,
+        1931,
+        157,
+        160
+      ],
+      "expected_bbox_xywh_px": [
+        1522,
+        1942,
+        166,
+        165
+      ],
+      "observed_bbox_xywh_px": [
+        1514,
+        1926,
+        166,
+        165
+      ],
+      "expected_centroid_xy_px": [
+        1604.35,
+        2025.09
+      ],
+      "observed_centroid_xy_px": [
+        1596.35,
+        2009.09
+      ],
+      "evidence_scores": {
+        "boundary_edge_score": 1.0,
+        "interior_edge_score": 0.9386,
+        "gradient_corr_score": 0.103,
+        "appearance_contrast_score": 1.0,
+        "structural_match_score": 0.5964,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 23.1,
+        "raw_dynamic_range": 63.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.003",
+      "node_id": 0,
+      "stencil_value": 27,
+      "cad_visibility": "PRESENT_IN_CAD_MASK",
+      "classification": "PRESENT",
+      "confidence_score": 0.9112,
+      "reason_code": "FASTENER_STRUCTURE_AND_CONTRAST_VERIFIED",
+      "reason_detail": "Verified structure (bnd=0.724, coreEd=0.075) and metallic contrast (std=20.2, dyn=63.0).",
+      "cad_bbox_xywh_px": [
+        1244,
+        889,
+        36,
+        131
+      ],
+      "expected_bbox_xywh_px": [
+        1208,
+        891,
+        37,
+        131
+      ],
+      "observed_bbox_xywh_px": [
+        1204,
+        883,
+        37,
+        131
+      ],
+      "expected_centroid_xy_px": [
+        1223.47,
+        960.84
+      ],
+      "observed_centroid_xy_px": [
+        1219.47,
+        952.84
+      ],
+      "evidence_scores": {
+        "boundary_edge_score": 1.0,
+        "interior_edge_score": 1.0,
+        "gradient_corr_score": 0.4118,
+        "appearance_contrast_score": 1.0,
+        "structural_match_score": 0.7353,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 20.23,
+        "raw_dynamic_range": 63.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.004",
+      "node_id": 0,
+      "stencil_value": 28,
+      "cad_visibility": "FRAGMENTED_OR_EDGE_ONLY",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=FRAGMENTED_OR_EDGE_ONLY; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": [
+        2575,
+        659,
+        16,
+        63
+      ],
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.001",
+      "node_id": 0,
+      "stencil_value": 29,
+      "cad_visibility": "ABSENT_IN_CAD_MASK",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=ABSENT_IN_CAD_MASK; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": null,
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.002",
+      "node_id": 0,
+      "stencil_value": 30,
+      "cad_visibility": "ABSENT_IN_CAD_MASK",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=ABSENT_IN_CAD_MASK; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": null,
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.027",
+      "node_id": 0,
+      "stencil_value": 31,
+      "cad_visibility": "ABSENT_IN_CAD_MASK",
+      "classification": "UNCERTAIN",
+      "confidence_score": 0.0,
+      "reason_code": "NOT_VISIBLE_IN_CAD_VIEW",
+      "reason_detail": "CAD mask visibility=ABSENT_IN_CAD_MASK; occluded/edge-only in CAD view (not assumed physically absent).",
+      "cad_bbox_xywh_px": null,
+      "expected_bbox_xywh_px": null,
+      "observed_bbox_xywh_px": null,
+      "expected_centroid_xy_px": null,
+      "observed_centroid_xy_px": null,
+      "evidence_scores": {
+        "boundary_edge_score": 0.0,
+        "interior_edge_score": 0.0,
+        "gradient_corr_score": 0.0,
+        "appearance_contrast_score": 0.0,
+        "structural_match_score": 0.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 0.0,
+        "raw_dynamic_range": 0.0
+      },
+      "potential_relocation": null
+    },
+    {
+      "case_id": "Case1",
+      "input_image": "BG_00_TestImage2.png",
+      "component_name": "hex nut style 1 gradeab_iso-7_BRep_1.028",
+      "node_id": 0,
+      "stencil_value": 32,
+      "cad_visibility": "PRESENT_IN_CAD_MASK",
+      "classification": "PRESENT",
+      "confidence_score": 0.9701,
+      "reason_code": "FASTENER_STRUCTURE_AND_CONTRAST_VERIFIED",
+      "reason_detail": "Verified structure (bnd=0.596, coreEd=0.062) and metallic contrast (std=45.4, dyn=138.8).",
+      "cad_bbox_xywh_px": [
+        2494,
+        660,
+        97,
+        63
+      ],
+      "expected_bbox_xywh_px": [
+        2504,
+        650,
+        100,
+        63
+      ],
+      "observed_bbox_xywh_px": [
+        2488,
+        662,
+        100,
+        63
+      ],
+      "expected_centroid_xy_px": [
+        2554.14,
+        681.47
+      ],
+      "observed_centroid_xy_px": [
+        2538.14,
+        693.47
+      ],
+      "evidence_scores": {
+        "boundary_edge_score": 1.0,
+        "interior_edge_score": 1.0,
+        "gradient_corr_score": 1.0,
+        "appearance_contrast_score": 1.0,
+        "structural_match_score": 1.0,
+        "occlusion_evidence": 0.0,
+        "relocation_evidence": 0.0,
+        "registration_confidence": 0.7006,
+        "raw_std": 45.42,
+        "raw_dynamic_range": 138.85
+      },
+      "potential_relocation": null
+    }
+  ]
+}

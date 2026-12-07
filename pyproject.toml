@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cadvision"
+version = "0.2.0"
+description = "Automated CPU-only CAD-to-Real Assembly Image Inspection System"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0,<3.0",
+    "scipy>=1.14,<2.0",
+    "opencv-python>=4.10,<6.0",
+    "scikit-image>=0.24,<1.0",
+    "scikit-learn>=1.5,<2.0",
+    "pandas>=2.2,<4.0",
+    "matplotlib>=3.9,<4.0",
+    "Pillow>=11.0,<14.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0,<10.0",
+]
+ui = [
+    "streamlit>=1.38,<2.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-v"
